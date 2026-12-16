@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.11"
+  version: "0.1.12"
 
 recipe:
   name: randompack-split
@@ -9,7 +9,7 @@ recipe:
 
 source:
   url: https://github.com/jonasson2/randompack/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 5362b2cf3fac177abd84ce1ad738c5b791bc55537de36f115333edfe50ed3cb4
+  sha256: bdffd6917efcb978a3915cea70836622994a5cd7e9375616666a936f1ccc4f22
 
 build:
   number: 0
